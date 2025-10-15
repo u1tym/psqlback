@@ -1,0 +1,16 @@
+{
+  "backup_format": "custom",
+  "tables": [
+    "hoge1",
+    "hoge2"
+  ],
+  "sequences": [
+  ],
+  "backup_folder": "./backups",
+  "include_schema": true,
+  "include_data": true,
+  "compress": true,
+  "separate_files": true,
+  "file_naming": "table_sequence",
+  "_comment": "Backup configuration. Set backup_format to 'custom' or 'sql'. Empty tables/sequences arrays means backup all. separate_files=true creates individual files for each table/sequence."
+}

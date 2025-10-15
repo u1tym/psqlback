@@ -1,0 +1,32 @@
+2025-10-15 09:36:41,221 - INFO - Starting database backup...
+2025-10-15 09:36:41,221 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 192.168.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_large_mst -t bhh_announcearea_medium_mst -t bhh_announcearea_small_mst -f ./backups\backup_20251015_093641.dump
+2025-10-15 09:37:02,604 - ERROR - Backup failed: pg_dump: エラー: データベース"nbsdb"への接続が失敗しました: サーバに接続できませんでした: Connection timed out (0x0000274C/10060)
+	サーバはホスト"192.168.2.138"で稼動していますか?
+	また、ポート5432でTCP/IP接続を受け付けていますか?
+
+2025-10-15 09:37:55,757 - INFO - Starting database backup...
+2025-10-15 09:37:55,759 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_large_mst -t bhh_announcearea_medium_mst -t bhh_announcearea_small_mst -f ./backups\backup_20251015_093755.dump
+2025-10-15 09:38:04,081 - INFO - Backup completed successfully: ./backups\backup_20251015_093755.dump
+2025-10-15 09:53:27,072 - INFO - Starting database backup...
+2025-10-15 09:53:27,085 - INFO - Backing up table: bhh_announcearea_large_mst
+2025-10-15 09:53:27,085 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_large_mst -f ./backups\bhh_announcearea_large_mst_20251015_095327.dump
+2025-10-15 09:53:28,192 - INFO - Backup completed successfully: ./backups\bhh_announcearea_large_mst_20251015_095327.dump
+2025-10-15 09:53:28,192 - INFO - Backing up table: bhh_announcearea_medium_mst
+2025-10-15 09:53:28,192 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_medium_mst -f ./backups\bhh_announcearea_medium_mst_20251015_095328.dump
+2025-10-15 09:53:31,222 - INFO - Backup completed successfully: ./backups\bhh_announcearea_medium_mst_20251015_095328.dump
+2025-10-15 09:53:31,228 - INFO - Backing up table: bhh_announcearea_small_mst
+2025-10-15 09:53:31,228 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_small_mst -f ./backups\bhh_announcearea_small_mst_20251015_095331.dump
+2025-10-15 09:53:34,804 - INFO - Backup completed successfully: ./backups\bhh_announcearea_small_mst_20251015_095331.dump
+2025-10-15 09:53:34,804 - INFO - Backup completed. Created 3 file(s)
+2025-10-15 09:56:35,861 - INFO - Starting database backup...
+2025-10-15 09:56:35,861 - INFO - Using unified timestamp: 20251015_095635
+2025-10-15 09:56:35,861 - INFO - Backing up table: bhh_announcearea_large_mst
+2025-10-15 09:56:35,861 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_large_mst -f ./backups\bhh_announcearea_large_mst_20251015_095635.dump
+2025-10-15 09:56:37,234 - INFO - Backup completed successfully: ./backups\bhh_announcearea_large_mst_20251015_095635.dump
+2025-10-15 09:56:37,234 - INFO - Backing up table: bhh_announcearea_medium_mst
+2025-10-15 09:56:37,234 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_medium_mst -f ./backups\bhh_announcearea_medium_mst_20251015_095635.dump
+2025-10-15 09:56:40,335 - INFO - Backup completed successfully: ./backups\bhh_announcearea_medium_mst_20251015_095635.dump
+2025-10-15 09:56:40,335 - INFO - Backing up table: bhh_announcearea_small_mst
+2025-10-15 09:56:40,339 - INFO - Executing backup command: D:\Program Files\PostgreSQL\12\bin\pg_dump.exe -h 172.17.2.138 -p 5432 -U nbs1 -d nbsdb -Fc -t bhh_announcearea_small_mst -f ./backups\bhh_announcearea_small_mst_20251015_095635.dump
+2025-10-15 09:56:44,069 - INFO - Backup completed successfully: ./backups\bhh_announcearea_small_mst_20251015_095635.dump
+2025-10-15 09:56:44,072 - INFO - Backup completed. Created 3 file(s)

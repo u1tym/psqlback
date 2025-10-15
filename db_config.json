@@ -1,0 +1,12 @@
+{
+  "host": "1.1.2.3",
+  "port": 5432,
+  "database": "db",
+  "username": "1",
+  "password": "100",
+  "postgresql_tools_path": "D:\\Program Files\\PostgreSQL\\12\\bin\\",
+  "pg_dump_path": "pg_dump.exe",
+  "pg_restore_path": "pg_restore.exe",
+  "psql_path": "psql.exe",
+  "_comment": "Database connection settings. Replace with your actual values. Set postgresql_tools_path to the directory containing PostgreSQL tools, or leave empty if tools are in PATH."
+}
